@@ -1,0 +1,50 @@
+PROMPTS DE «EL VIDEO CON IA YA ES CASI GRATIS» · MAGI-2 CONTRA SEEDANCE 2.5 (@soydiegoosorio)
+CÓMO USARLOS: con Claude Code abierto y Higgsfield conectado, pega el prompt principal y deja este archivo en tu carpeta.
+MAGI-2 (magi_2) solo trabaja en 1080p y cobra 2,5 créditos por segundo: cada tramo de 5 s = 12,5 créditos.
+Mis 5 tramos costaron 62,5 créditos = 0,80 dólares. Los mismos 5 en Seedance 2.5 a 1080p costarían 400 créditos = 5,11 dólares.
+Se le pasa el tramo de tu video como video de referencia y el texto dice "video edit": así respeta tu cara, tus gestos y el encuadre.
+
+==============================================================================
+PROMPT PRINCIPAL (para Claude)
+==============================================================================
+
+Quiero editar un video mío con MAGI-2 de Higgsfield, sin volver a grabar. Mi video está en esta carpeta. Hazlo así y muéstrame cada resultado: 1) Corta 5 tramos de 5 segundos de mi video (sin audio) y pasa cada uno por MAGI-2 (magi_2, 1080p, 9:16, sin audio), con el tramo como video de referencia. 2) A cada tramo dale el pedido base del archivo de prompts más UNO de los 5 cambios: campo soleado, tormenta con avión, iluminación, reemplazo de un objeto y cambio de ropa. 3) Antes de generar dime cuántos créditos va a costar (MAGI-2 cobra 2,5 por segundo) y espera mi OK. 4) Cuando lleguen, mide si cada video quedó al mismo ritmo que el original y, si no, ajusta la velocidad para que la boca cuadre con mi voz. 5) Arma el video final con mi audio original: cada efecto entra cuando lo nombro y al final dime cuánto costó todo.
+
+==============================================================================
+PEDIDO BASE (va al inicio de los 5)
+==============================================================================
+
+Video edit of the input video. Keep the person exactly as in the original video, frame by frame: the same face, glasses, hair, clothes and accessories, the same hand gestures, the same lip movements and the same timing, and the same camera framing. Photorealistic, natural.
+
+==============================================================================
+CAMBIO 1 · CAMPO SOLEADO
+==============================================================================
+
+Video edit of the input video. Keep the person exactly as in the original video, frame by frame: the same face, glasses, hair, clothes and accessories, the same hand gestures, the same lip movements and the same timing, and the same camera framing. Photorealistic, natural. Only change the location: replace the room with a sunny green meadow in golden late-afternoon light, tall grass and trees far behind, blue sky; the seat now stands in the meadow and warm sunlight falls on the person.
+
+==============================================================================
+CAMBIO 2 · TORMENTA CON AVIÓN
+==============================================================================
+
+Video edit of the input video. Keep the person exactly as in the original video, frame by frame: the same face, glasses, hair, clothes and accessories, the same hand gestures, the same lip movements and the same timing, and the same camera framing. Photorealistic, natural. Only change the location and the weather: the same seat is in a green meadow at night during a storm, heavy rain falling and distant lightning; around the second second a large passenger airplane with its lights on flies low across the dark sky behind the person, from left to right.
+
+==============================================================================
+CAMBIO 3 · ILUMINACIÓN
+==============================================================================
+
+Video edit of the input video. Keep the person exactly as in the original video, frame by frame: the same face, glasses, hair, clothes and accessories, the same hand gestures, the same lip movements and the same timing, and the same camera framing. Photorealistic, natural. Same room, only change the lighting: the room lights are off, moody cinematic night lighting, a single warm table lamp lights the person from one side and a deep red neon glow washes over the wall behind.
+
+==============================================================================
+CAMBIO 4 · REEMPLAZO DE OBJETOS
+==============================================================================
+
+Video edit of the input video. Keep the person exactly as in the original video, frame by frame: the same face, glasses, hair, clothes and accessories, the same hand gestures, the same lip movements and the same timing, and the same camera framing. Photorealistic, natural. Same room and lighting, only replace one object: [the object behind you, e.g. "the white photography umbrella light"] becomes a tall green monstera plant in a ceramic pot. Everything else stays identical.
+
+==============================================================================
+CAMBIO 5 · REEMPLAZO DE PERSONAJE (ROPA)
+==============================================================================
+
+Video edit of the input video. Keep the person exactly as in the original video, frame by frame: the same face, glasses, hair, clothes and accessories, the same hand gestures, the same lip movements and the same timing, and the same camera framing. Photorealistic, natural. Same room and lighting, only change the clothes: the person's top becomes a mustard-yellow linen button-up shirt with short sleeves. The face, glasses, the rest of the outfit and everything else stay identical.
+
+Ejemplo de comando (Claude lo arma solo):
+higgsfield generate create magi_2 --video tramo1.mp4 --prompt "<pedido base + cambio 1>" --duration 5 --resolution 1080p --aspect_ratio 9:16 --generate_audio false --wait
